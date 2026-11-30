@@ -1,0 +1,6 @@
+# Static HTML site shipped as a zip archive (bài 27 (1).zip).
+# No framework or package manager — the "build" just unpacks the archive
+# into a publish directory.
+[build]
+  command = "unzip -o 'bài 27 (1).zip' -d dist"
+  publish = "dist"
